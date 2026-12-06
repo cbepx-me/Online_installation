@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T04:06:32Z",
+  "last_updated": "2026-12-06T04:34:08Z",
   "repository_name": "StockOS Software Repository",
   "repository_version": "1.0.4",
   "software": [
@@ -84,8 +84,8 @@
       "description_zh": "魔改系统用来定制默认的遮罩设置的软件。",
       "category": "tools",
       "download_url": "Bezel_Custom_Manager_v1.2.zip",
-      "size": 364135,
-      "md5": "7ae9746f20caf10a100f468b13ee3e07",
+      "size": 248029,
+      "md5": "f8bf456333bc65fd437d2fa80c2fa0a5",
       "icon_url": "icon.png",
       "author": "cbepx-me",
       "screenshots": [
@@ -108,8 +108,8 @@
       "description_zh": "一款用来查看硬件温度和电池信息的软件。",
       "category": "tools",
       "download_url": "temp_v1.0.zip",
-      "size": 342263,
-      "md5": "3e9d4a64b103fd150d374e58df0914f6",
+      "size": 226158,
+      "md5": "51ba1082fa97760cfbce68a77bdf8cac",
       "icon_url": "kai4man.png",
       "author": "KAI4MAN",
       "screenshots": [
@@ -132,8 +132,8 @@
       "description_zh": "一款支持时钟，秒表，倒计时和时间设置功能的软件。",
       "category": "tools",
       "download_url": "clock_v1.3.zip",
-      "size": 563793,
-      "md5": "1f1b6a7101f8cdc94028b498ab01e142",
+      "size": 447684,
+      "md5": "2d9f2fb97bcb898f5cdf0b73e336b285",
       "icon_url": "icon.png",
       "author": "cbepx-me",
       "screenshots": [
@@ -156,8 +156,8 @@
       "description_zh": "一款用来浏览图片的软件，支持幻灯片播放。",
       "category": "tools",
       "download_url": "Img_browser_v1.2.zip",
-      "size": 365241,
-      "md5": "8be352fe9a5f5f7ba92ce790e775b8ea",
+      "size": 249135,
+      "md5": "3f9417bb2390ea0fe799c694d2b9454c",
       "icon_url": "icon.png",
       "author": "cbepx-me",
       "screenshots": [
@@ -470,8 +470,8 @@
       "description_zh": "早期魔改版系统包含的主题管理器，适合本地安装主题包。",
       "category": "tools",
       "download_url": "Theme_Manager_v1.2.zip",
-      "size": 524219,
-      "md5": "3842957ebbf0a656533f99ed805d2310",
+      "size": 408113,
+      "md5": "d1de299d065898e680fb8dceea3110f5",
       "icon_url": "cbepx-me.png",
       "author": "G.R.H",
       "screenshots": [
