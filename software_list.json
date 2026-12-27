@@ -9,7 +9,7 @@
       "name_zh": "PPSSPP 2.0.2 XMB H700",
       "version": "0.3b",
       "description_en": "The original PSP XMB menu (PPSSPP 2.0.2) with a separate, faster engine for the games, on the stock-based OS of Anbernic H700 handhelds.",
-      "description_zh": "原始的PSP XMB菜单（PPSSPP 2.0.2）在Anbernic H700手持设备的基于股票的操作系统上，为游戏提供了一个单独的、更快的引擎。",
+      "description_zh": "原始的PSP XMB菜单（PPSSPP 2.0.2）在Anbernic H700手持设备的基于官方操作系统上，为游戏提供了一个单独的、更快的引擎。",
       "category": "emulators",
       "download_url": "ppsspp-xmb-h700-v0.3-beta.zip",
       "size": 48445042,
