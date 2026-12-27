@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T03:42:21Z",
+  "last_updated": "2026-12-27T03:49:29Z",
   "repository_name": "StockOS Software Repository",
   "repository_version": "1.0.4",
   "software": [
@@ -12,8 +12,8 @@
       "description_zh": "原始的PSP XMB菜单（PPSSPP 2.0.2）在Anbernic H700手持设备的基于官方操作系统上，为游戏提供了一个单独的、更快的引擎。",
       "category": "emulators",
       "download_url": "ppsspp-xmb-h700-v0.3-beta.zip",
-      "size": 48445042,
-      "md5": "f658cf606421e4c6cf5ab61ab2950bef",
+      "size": 48445043,
+      "md5": "2b227503b444609b4a4508263d6a786b",
       "icon_url": "jerson1000.png",
       "author": "jerson1000",
       "screenshots": [
